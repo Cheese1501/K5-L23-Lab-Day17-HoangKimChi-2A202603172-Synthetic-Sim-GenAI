@@ -17,8 +17,8 @@
 - [x] `report/ai_images.md`: model, prompt, số ảnh sinh và giữ, lỗi thường gặp, so với CARLA
 
 ## Nộp
-- [ ] `git push`, mở repo trên GitHub thấy đủ file
+- [x] `git push`, mở repo trên GitHub thấy đủ file
 - [x] Repo **public**, không có token hay thông tin cá nhân
 - [ ] Dán link repo lên LMS trước hạn
 
-Kiểm tra ngày 01/12/2026: Python 3.12.10, đủ 25 ảnh (5/nhóm), 231 box; `parse_xml` và `label_ai.py --resume` thành công. Tool sinh ảnh không tiết lộ tên/phiên bản model nền, đã ghi rõ trong report. G1 có ba ảnh trẻ đứng cạnh bus, mức che khuất yếu; đây là hạn chế cần đọc cùng ô hoàn thành số lượng. Các mục nộp còn chờ chủ repo xác nhận push và nộp LMS. Chỉ stage file bài lab; file PDF ngoài danh sách bài nộp đang untracked được giữ nguyên.
+Kiểm tra ngày 01/12/2026: Python 3.12.10, đủ 25 ảnh (5/nhóm), 231 box; `parse_xml` và `label_ai.py --resume` thành công. Tool sinh ảnh không tiết lộ tên/phiên bản model nền, đã ghi rõ trong report. G1 có ba ảnh trẻ đứng cạnh bus, mức che khuất yếu; đây là hạn chế cần đọc cùng ô hoàn thành số lượng. Đã push lên origin/main; còn chờ nộp link trên LMS. Chỉ stage file bài lab; file PDF ngoài danh sách bài nộp đang untracked được giữ nguyên.
